@@ -2,7 +2,7 @@
 
 All HTAN Centers are required to encode their data and metadata in a **common HTAN Data Model**. The HTAN Data Model is created via a community Request for Comment (RFC) process, with participation from all HTAN Centers, and covers clinical, biospecimen, genomic, transcriptomic, proteomic, imaging and spatial profiling data.
 
-> If you'd like to jump into the details, we also have an up-to-date specification of [HTAN Phase 2 Data Model](https://htan2-data-model.readthedocs.io/en/main/index.html).
+> If you'd like to jump into the details, we have a legacy specification of the [HTAN Phase 1 Data Model](https://github.com/ncihtan/data-models) and also have an up-to-date specification of the [HTAN Phase 2 Data Model](https://htan2-data-model.readthedocs.io/en/main/index.html).
 
 The HTAN Data Model encompasses **Metadata Standards**, **File Standards**, **Identifiers** and a **Relationship Model**. 
 
