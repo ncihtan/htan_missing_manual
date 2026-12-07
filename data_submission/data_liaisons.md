@@ -19,21 +19,4 @@ Upon joining HTAN, Centers are assigned a Data Liaison from the DCC.  Trans-Netw
 
 ## Phase 1 Liaisons
 
-| Atlas | Atlas ID | Liaison | Email |
-|-------|----------|---------|-------|
-| PILOT - HTAPP | HTA1 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| PILOT - PCAPP | HTA2 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN BU | HTA3 | HTAN Help Desk | htan@sagebionetworks.jira.com | 
-| HTAN CHOP | HTA4 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN DFCI | HTA5 | HTAN Help Desk | htan@sagebionetworks.jira.com | 
-| HTAN Duke | HTA6 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN HMS | HTA7 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN MSK | HTA8 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN OHSU | HTA9 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN Stanford | HTA10 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN Vanderbilt | HTA11 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| HTAN WUSTL | HTA12 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| TNP SARDANA | HTA13 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| TNP TMA | HTA14 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| TNP SRRS | HTA15 | HTAN Help Desk | htan@sagebionetworks.jira.com |
-| TNP CASI | HTA16 | HTAN Help Desk | htan@sagebionetworks.jira.com |
+Any question from Phase 1 Liaisons should be directed to the [HTAN Help Desk](htan@sagebionetworks.jira.com)
