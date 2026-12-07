@@ -24,4 +24,4 @@ Upon joining HTAN, Centers are assigned a Data Liaison from the DCC.  Trans-Netw
 
 ## Phase 1 Liaisons
 
-Any question from Phase 1 Liaisons should be directed to the [HTAN Help Desk](htan@sagebionetworks.jira.com)
+Any question from Phase 1 Liaisons should be directed to the [HTAN Help Desk](https://sagebionetworks.jira.com/servicedesk/customer/portal/1) or by sending email to htan@sagebionetworks.jira.com.
